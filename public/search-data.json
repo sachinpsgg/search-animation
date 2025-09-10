@@ -1,0 +1,17 @@
+[
+  {"id":"p1","type":"people","title":"Caroline Dribsson","subtitle":"Unactivated","avatar":"https://i.pravatar.cc/64?img=11","status":"offline"},
+  {"id":"p2","type":"people","title":"Adam Cadribean","subtitle":"Active 1w ago","avatar":"https://i.pravatar.cc/64?img=12","status":"away"},
+  {"id":"p3","type":"people","title":"Margareth Cendribbssen","subtitle":"Active 1w ago","avatar":"https://i.pravatar.cc/64?img=13","status":"online"},
+  {"id":"p4","type":"people","title":"Randall Johnsson","subtitle":"Active now","avatar":"https://i.pravatar.cc/64?img=15","status":"online"},
+
+  {"id":"f1","type":"files","title":"final_dribbble_presentation.jpg","subtitle":"in Presentations • Edited 1w ago","icon":"file"},
+  {"id":"f2","type":"files","title":"dribbble_animation.avi","subtitle":"in Videos • Added 1w ago","icon":"file-video"},
+  {"id":"f3","type":"files","title":"Dribbble Folder","subtitle":"in Projects • 12 Files • Edited 2m ago","icon":"folder"},
+  {"id":"f4","type":"files","title":"Random Michal Folder","subtitle":"12 Files • in Photos • Edited 12m ago","icon":"folder"},
+  {"id":"f5","type":"files","title":"crative_file_frandkies.jpg","subtitle":"in Photos/Assets • Edited 12m ago","icon":"file"},
+
+  {"id":"c1","type":"chats","title":"Drib project chat","subtitle":"New designs shared yesterday","icon":"message-square"},
+  {"id":"c2","type":"chats","title":"Design standup","subtitle":"Daily sync notes","icon":"message-square"},
+
+  {"id":"l1","type":"lists","title":"Drib tasks","subtitle":"12 items","icon":"list"}
+]
